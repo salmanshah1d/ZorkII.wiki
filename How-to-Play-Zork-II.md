@@ -1,6 +1,7 @@
 **How to play Zork II **
 
 **Basic commands: **
+
 talk `name`
 
 go `direction`
