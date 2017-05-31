@@ -1,6 +1,6 @@
-**How to play Zork II **
+**How to play Zork II**
 
-**Basic commands: **
+**Basic commands:**
 
 talk `name`
 
