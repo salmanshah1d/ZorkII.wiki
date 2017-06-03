@@ -1,1 +1,1 @@
-Welcome to ROAD TO ZION (not the full name yet) WIKI!!! 👍 
+Welcome to the Road To Zion Wiki!
