@@ -23,6 +23,7 @@ attack `enemy` attacks an enemy; sword and armour are required to start battle
 `#` When talking to NPC's, you will respond using set options such as (1, 2, 3...)
 
 **NOTES:**
+
 **1) When buying from NPC's, some of them will have items that end in (WA) or (AA), these stand for Weapon Attachment or Armour Attachment.**
 
 **2) The game doesn't automatically quit, in case the player wants to keep going through rooms for fun even once they get 5 gems.**
