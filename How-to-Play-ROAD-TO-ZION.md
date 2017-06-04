@@ -6,7 +6,7 @@ talk `name` talks to NPC present in the room
 
 go `direction` goes in the direction specified
 
-use `item` (you can use any item, such as food, weapon attachments (denoted by a WA), armour attachments (donated by AA) but if an item is unusable, it'll just tell you that)
+use `item` (you can use any item, such as food, weapon attachments (denoted by a WA), armour attachments (donated by AA) but if an item is unusable, it'll just tell you that; if you use a weapon, it becomes your main weapon)
 
 take `item` equips armour and sword when taken or just takes an item from the room
 
