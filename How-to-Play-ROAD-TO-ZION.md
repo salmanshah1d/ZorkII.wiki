@@ -16,10 +16,10 @@ attack `enemy` attacks an enemy; sword and armour are required to start battle
 
 `quit` exits game
 
-'enter' When presented with a line of text, you will press enter to get the next line of text (where mentioned)
+`enter` When presented with a line of text, you will press enter to get the next line of text (where mentioned)
 
-'help' shows all available options
+`help` shows all available options
 
-'#' When talking to NPC's, you will respond using set options such as (1, 2, 3...)
+`#` When talking to NPC's, you will respond using set options such as (1, 2, 3...)
 
 **NOTE: When buying from NPC's, some of them will have items that end in (WA) or (AA), these stand for Weapon Attachment or Armour Attachment.**
