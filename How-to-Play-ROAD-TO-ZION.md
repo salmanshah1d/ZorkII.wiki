@@ -2,14 +2,20 @@
 
 **Basic commands:**
 
-talk `name`
+talk `name` talks to NPC present in the room
 
-go `direction`
+go `direction` goes in the direction specified
 
-use `item`
+use `item` (you can use any item, such as food, weapon attachments (denoted by a WA), armour attachments (donated by AA) but if an item is unusable, it'll just tell you that)
 
-take `item`
+take `item` equips armour and sword when taken or just takes an item from the room
 
-attack `enemy` 
+attack `enemy` attacks an enemy; sword and armour are required to start battle
 
-`quit`
+`quit` exits game
+
+'enter' When presented with a line of text, you will press enter to get the next line of text (where mentioned)
+
+'#' When talking to NPC's, you will respond using set options such as (1, 2, 3...)
+
+**NOTE: When buying from NPC's, some of them will have items that end in (WA) or (AA), these stand for Weapon Attachment or Armour Attachment.**
