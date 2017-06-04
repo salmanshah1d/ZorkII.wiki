@@ -27,3 +27,5 @@ attack `enemy` attacks an enemy; sword and armour are required to start battle
 **1) When buying from NPC's, some of them will have items that end in (WA) or (AA), these stand for Weapon Attachment or Armour Attachment.**
 
 **2) The game doesn't automatically quit, in case the player wants to keep going through rooms for fun even once they get 5 gems.**
+
+**3) When you pick up weapons dropped by enemies (such as shanks), you can't use them, but you can later sell them to NPC's to generate cash.**
