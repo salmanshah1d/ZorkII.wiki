@@ -10,11 +10,15 @@ use `item` (you can use any item, such as food, weapon attachments (denoted by a
 
 take `item` equips armour and sword when taken or just takes an item from the room
 
+drop `item` drops specified item into the room you are currently in
+
 attack `enemy` attacks an enemy; sword and armour are required to start battle
 
 `quit` exits game
 
 'enter' When presented with a line of text, you will press enter to get the next line of text (where mentioned)
+
+'help' shows all available options
 
 '#' When talking to NPC's, you will respond using set options such as (1, 2, 3...)
 
