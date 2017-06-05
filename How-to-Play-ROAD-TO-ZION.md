@@ -28,4 +28,6 @@ attack `enemy` attacks an enemy; sword and armour are required to start battle
 
 **2) The game doesn't automatically quit, in case the player wants to keep going through rooms for fun even once they get 5 gems.**
 
-**3) When you pick up weapons dropped by enemies (such as shanks), you can't use them, but you can later sell them to NPC's to generate cash.**
+**3) When you pick up weapons dropped by enemies (such as shanks), you can't use them, but you can later sell them to NPC's to generate cash. Make sure to take advantage of this. You will definitely need it.**
+
+**4) Make sure to buy LOTS of food from ShayanShakeri.**
